@@ -2,7 +2,7 @@ Title: AI Act
 
 URL Source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 
-Published Time: Fri, 27 Nov 2026 16:42:14 GMT
+Published Time: Sat, 28 Nov 2026 15:16:57 GMT
 
 Markdown Content:
 [Skip to main content](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai#main-content)
@@ -34,12 +34,12 @@ Close
 *   [el ελληνικά](https://digital-strategy.ec.europa.eu/el/policies/regulatory-framework-ai)
 *   [en English](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
 *   [fr français](https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai)
-*   [ga Gaeilge](https://digital-strategy.ec.europa.eu/ga/node/9745)
+*   [ga Gaeilge](https://digital-strategy.ec.europa.eu/ga/policies/regulatory-framework-ai)
 *   [hr hrvatski](https://digital-strategy.ec.europa.eu/hr/policies/regulatory-framework-ai)
 *   [it italiano](https://digital-strategy.ec.europa.eu/it/policies/regulatory-framework-ai)
 *   [lv latviešu](https://digital-strategy.ec.europa.eu/lv/policies/regulatory-framework-ai)
 *   [lt lietuvių](https://digital-strategy.ec.europa.eu/lt/policies/regulatory-framework-ai)
-*   [hu magyar](https://digital-strategy.ec.europa.eu/hu/node/9745)
+*   [hu magyar](https://digital-strategy.ec.europa.eu/hu/policies/regulatory-framework-ai)
 *   [mt Malti](https://digital-strategy.ec.europa.eu/mt/policies/regulatory-framework-ai)
 *   [nl Nederlands](https://digital-strategy.ec.europa.eu/nl/policies/regulatory-framework-ai)
 *   [pl polski](https://digital-strategy.ec.europa.eu/pl/policies/regulatory-framework-ai)
