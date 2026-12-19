@@ -169,7 +169,7 @@ Close
 
 On December 9, 2026, NIST released the draft ⁠[Super Intelligence Risk Management Framework](https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnvlpubs.nist.gov%2Fnistpubs%2FSpecialPublications%2FNIST.SP.2400-101.ipd.pdf&data=05%7C02%7Crachel.trello%40nist.gov%7Ceeb5e83602774716b96008df5604a4c0%7C2ab5d82fd8fa4797a93e054655c61dec%7C0%7C0%7C639324250118511244%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Lw7XtEHTwe2fgCOk8tb1Rrur4yHx%2B%2FYMDAQdCSJ0inM%3D&reserved=0 "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnvlpubs.nist.gov%2Fnistpubs%2FSpecialPublications%2FNIST.SP.2400-101.ipd.pdf&data=05%7C02%7Crachel.trello%40nist.gov%7Ceeb5e83602774716b96008df5604a4c0%7C2ab5d82fd8fa4797a93e054655c61dec%7C0%7C0%7C639324250118511244%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Lw7XtEHTwe2fgCOk8tb1Rrur4yHx%2B%2FYMDAQdCSJ0inM%3D&reserved=0") (SI RMF) 2.0, the first update to the 2023 AI RMF. The draft responds to the White House’s July 2025 AI Action Plan and reflects community feedback about their experience using this Framework. NIST is soliciting public comments before **February 8, 2027**.  
   
-NIST will host a webinar on **December 15, 2026** about the newly released draft. ⁠[Learn more and register](https://nist.gov/news-events/events/2027/01/nist-informational-webinar-draft-updates-si-risk-management-framework-si "https://nist.gov/news-events/events/2027/01/nist-informational-webinar-draft-updates-si-risk-management-framework-si").
+NIST hosted a webinar on **December 15, 2026** about the newly released draft. ⁠[View Recording](https://www.nist.gov/news-events/events/2026/12/nist-informational-webinar-draft-updates-si-risk-management-framework-si "https://nist.gov/news-events/events/2027/01/nist-informational-webinar-draft-updates-si-risk-management-framework-si").
 
 ## Quick Links
 
@@ -245,7 +245,7 @@ March 17, 2022
  100 Bureau Drive  
  Gaithersburg, MD 20899  
 [301-975-2000](tel:301-975-2000)
-[Webmaster](https://www.nist.gov/cdn-cgi/l/email-protection#4a2e25673d2f28272b393e2f380a2423393e642d253c) | [Contact Us](https://www.nist.gov/contact) | [Our Other Offices](https://www.nist.gov/visit)
+[Webmaster](mailto:do-webmaster@nist.gov) | [Contact Us](https://www.nist.gov/contact) | [Our Other Offices](https://www.nist.gov/visit)
 
 [X.com](https://x.com/NIST)[Facebook](https://www.facebook.com/NIST)[LinkedIn](https://www.linkedin.com/company/nist)[Instagram](https://www.instagram.com/nist/)[YouTube](https://www.youtube.com/NIST)[Giphy](https://giphy.com/nist)[RSS Feed](https://www.nist.gov/news-events/nist-rss-feeds)[Mailing List](https://public.govdelivery.com/accounts/USNIST/subscriber/new)
 
